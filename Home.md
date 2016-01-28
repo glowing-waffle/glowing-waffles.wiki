@@ -1,5 +1,7 @@
 # Roadmap
 
+Go here for editing for now: https://docs.google.com/document/d/1dey3VRDZJdIRP7NfXwqRejlTp7RxrFc9skXHZ49-mb4/edit?usp=sharing
+
 This repository contains software that does three things related to point source:
 
 * Image viewer with:
